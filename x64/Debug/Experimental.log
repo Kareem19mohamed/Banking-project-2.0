@@ -1,0 +1,315 @@
+﻿  clsMainScreen.cpp
+C:\Users\kareem\source\repos\Experimental\Experimental\clsString.h(38,25): warning C4267: 'return': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'clsMainScreen.cpp')
+  
+C:\Users\kareem\source\repos\Experimental\Experimental\clsString.h(43,29): warning C4267: 'return': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'clsMainScreen.cpp')
+  
+C:\Users\kareem\source\repos\Experimental\Experimental\clsString.h(55,30): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'clsMainScreen.cpp')
+  
+C:\Users\kareem\source\repos\Experimental\Experimental\clsString.h(192,29): warning C4267: 'return': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'clsMainScreen.cpp')
+  
+C:\Users\kareem\source\repos\Experimental\Experimental\clsString.h(322,30): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'clsMainScreen.cpp')
+  
+C:\Users\kareem\source\repos\Experimental\Experimental\clsString.h(370,22): warning C4267: 'initializing': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'clsMainScreen.cpp')
+  
+C:\Users\kareem\source\repos\Experimental\Experimental\clsInputValidate.h(115,16): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'clsMainScreen.cpp')
+  
+C:\Users\kareem\source\repos\Experimental\Experimental\clsInputValidate.h(119,26): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'clsMainScreen.cpp')
+  
+C:\Users\kareem\source\repos\Experimental\Experimental\clsBankClient.h(28,65): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'clsMainScreen.cpp')
+  
+C:\Users\kareem\source\repos\Experimental\Experimental\clsBankClient.h(363,28): warning C4244: '+=': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'clsMainScreen.cpp')
+  
+C:\Users\kareem\source\repos\Experimental\Experimental\clsBankClient.h(376,32): warning C4244: '-=': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'clsMainScreen.cpp')
+  
+C:\Users\kareem\source\repos\Experimental\Experimental\clsAddNewClientScreen.h(30,66): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'clsMainScreen.cpp')
+  
+C:\Users\kareem\source\repos\Experimental\Experimental\clsUpdateClientScreen.h(47,66): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'clsMainScreen.cpp')
+  
+C:\Users\kareem\source\repos\Experimental\Experimental\clsUtil.h(64,5): warning C4102: 'defualt': unreferenced label
+  (compiling source file 'clsMainScreen.cpp')
+  
+C:\Users\kareem\source\repos\Experimental\Experimental\clsTotalBalancesScreen.h(57,82): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+  (compiling source file 'clsMainScreen.cpp')
+  
+C:\Users\kareem\source\repos\Experimental\Experimental\clsTransferScreen.h(36,51): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'clsMainScreen.cpp')
+  
+C:\Users\kareem\source\repos\Experimental\Experimental\clsTransferScreen.h(40,55): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'clsMainScreen.cpp')
+  
+C:\Users\kareem\source\repos\Experimental\Experimental\clsUpdateUserScreen.h(118,17): warning C4129: 'S': unrecognized character escape sequence
+  (compiling source file 'clsMainScreen.cpp')
+  
+  clsManageUsersScreen.cpp
+C:\Users\kareem\source\repos\Experimental\Experimental\clsString.h(38,25): warning C4267: 'return': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'clsManageUsersScreen.cpp')
+  
+C:\Users\kareem\source\repos\Experimental\Experimental\clsString.h(43,29): warning C4267: 'return': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'clsManageUsersScreen.cpp')
+  
+C:\Users\kareem\source\repos\Experimental\Experimental\clsString.h(55,30): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'clsManageUsersScreen.cpp')
+  
+C:\Users\kareem\source\repos\Experimental\Experimental\clsString.h(192,29): warning C4267: 'return': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'clsManageUsersScreen.cpp')
+  
+C:\Users\kareem\source\repos\Experimental\Experimental\clsString.h(322,30): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'clsManageUsersScreen.cpp')
+  
+C:\Users\kareem\source\repos\Experimental\Experimental\clsString.h(370,22): warning C4267: 'initializing': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'clsManageUsersScreen.cpp')
+  
+C:\Users\kareem\source\repos\Experimental\Experimental\clsInputValidate.h(115,16): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'clsManageUsersScreen.cpp')
+  
+C:\Users\kareem\source\repos\Experimental\Experimental\clsInputValidate.h(119,26): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'clsManageUsersScreen.cpp')
+  
+C:\Users\kareem\source\repos\Experimental\Experimental\clsBankClient.h(28,65): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'clsManageUsersScreen.cpp')
+  
+C:\Users\kareem\source\repos\Experimental\Experimental\clsBankClient.h(363,28): warning C4244: '+=': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'clsManageUsersScreen.cpp')
+  
+C:\Users\kareem\source\repos\Experimental\Experimental\clsBankClient.h(376,32): warning C4244: '-=': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'clsManageUsersScreen.cpp')
+  
+C:\Users\kareem\source\repos\Experimental\Experimental\clsAddNewClientScreen.h(30,66): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'clsManageUsersScreen.cpp')
+  
+C:\Users\kareem\source\repos\Experimental\Experimental\clsUpdateUserScreen.h(118,17): warning C4129: 'S': unrecognized character escape sequence
+  (compiling source file 'clsManageUsersScreen.cpp')
+  
+  clsTransactionScreen.cpp
+C:\Users\kareem\source\repos\Experimental\Experimental\clsString.h(38,25): warning C4267: 'return': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'clsTransactionScreen.cpp')
+  
+C:\Users\kareem\source\repos\Experimental\Experimental\clsString.h(43,29): warning C4267: 'return': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'clsTransactionScreen.cpp')
+  
+C:\Users\kareem\source\repos\Experimental\Experimental\clsString.h(55,30): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'clsTransactionScreen.cpp')
+  
+C:\Users\kareem\source\repos\Experimental\Experimental\clsString.h(192,29): warning C4267: 'return': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'clsTransactionScreen.cpp')
+  
+C:\Users\kareem\source\repos\Experimental\Experimental\clsString.h(322,30): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'clsTransactionScreen.cpp')
+  
+C:\Users\kareem\source\repos\Experimental\Experimental\clsString.h(370,22): warning C4267: 'initializing': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'clsTransactionScreen.cpp')
+  
+C:\Users\kareem\source\repos\Experimental\Experimental\clsInputValidate.h(115,16): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'clsTransactionScreen.cpp')
+  
+C:\Users\kareem\source\repos\Experimental\Experimental\clsInputValidate.h(119,26): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'clsTransactionScreen.cpp')
+  
+C:\Users\kareem\source\repos\Experimental\Experimental\clsBankClient.h(28,65): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'clsTransactionScreen.cpp')
+  
+C:\Users\kareem\source\repos\Experimental\Experimental\clsBankClient.h(363,28): warning C4244: '+=': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'clsTransactionScreen.cpp')
+  
+C:\Users\kareem\source\repos\Experimental\Experimental\clsBankClient.h(376,32): warning C4244: '-=': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'clsTransactionScreen.cpp')
+  
+C:\Users\kareem\source\repos\Experimental\Experimental\clsUtil.h(64,5): warning C4102: 'defualt': unreferenced label
+  (compiling source file 'clsTransactionScreen.cpp')
+  
+C:\Users\kareem\source\repos\Experimental\Experimental\clsTotalBalancesScreen.h(57,82): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+  (compiling source file 'clsTransactionScreen.cpp')
+  
+C:\Users\kareem\source\repos\Experimental\Experimental\clsTransferScreen.h(36,51): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'clsTransactionScreen.cpp')
+  
+C:\Users\kareem\source\repos\Experimental\Experimental\clsTransferScreen.h(40,55): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'clsTransactionScreen.cpp')
+  
+  clsTransferScreen.cpp
+C:\Users\kareem\source\repos\Experimental\Experimental\clsString.h(38,25): warning C4267: 'return': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'clsTransferScreen.cpp')
+  
+C:\Users\kareem\source\repos\Experimental\Experimental\clsString.h(43,29): warning C4267: 'return': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'clsTransferScreen.cpp')
+  
+C:\Users\kareem\source\repos\Experimental\Experimental\clsString.h(55,30): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'clsTransferScreen.cpp')
+  
+C:\Users\kareem\source\repos\Experimental\Experimental\clsString.h(192,29): warning C4267: 'return': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'clsTransferScreen.cpp')
+  
+C:\Users\kareem\source\repos\Experimental\Experimental\clsString.h(322,30): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'clsTransferScreen.cpp')
+  
+C:\Users\kareem\source\repos\Experimental\Experimental\clsString.h(370,22): warning C4267: 'initializing': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'clsTransferScreen.cpp')
+  
+C:\Users\kareem\source\repos\Experimental\Experimental\clsBankClient.h(28,65): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'clsTransferScreen.cpp')
+  
+C:\Users\kareem\source\repos\Experimental\Experimental\clsBankClient.h(363,28): warning C4244: '+=': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'clsTransferScreen.cpp')
+  
+C:\Users\kareem\source\repos\Experimental\Experimental\clsBankClient.h(376,32): warning C4244: '-=': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'clsTransferScreen.cpp')
+  
+C:\Users\kareem\source\repos\Experimental\Experimental\clsInputValidate.h(115,16): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'clsTransferScreen.cpp')
+  
+C:\Users\kareem\source\repos\Experimental\Experimental\clsInputValidate.h(119,26): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'clsTransferScreen.cpp')
+  
+C:\Users\kareem\source\repos\Experimental\Experimental\clsTransferScreen.h(36,51): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'clsTransferScreen.cpp')
+  
+C:\Users\kareem\source\repos\Experimental\Experimental\clsTransferScreen.h(40,55): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'clsTransferScreen.cpp')
+  
+  clsUpdateClientScreen.cpp
+C:\Users\kareem\source\repos\Experimental\Experimental\clsString.h(38,25): warning C4267: 'return': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'clsUpdateClientScreen.cpp')
+  
+C:\Users\kareem\source\repos\Experimental\Experimental\clsString.h(43,29): warning C4267: 'return': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'clsUpdateClientScreen.cpp')
+  
+C:\Users\kareem\source\repos\Experimental\Experimental\clsString.h(55,30): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'clsUpdateClientScreen.cpp')
+  
+C:\Users\kareem\source\repos\Experimental\Experimental\clsString.h(192,29): warning C4267: 'return': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'clsUpdateClientScreen.cpp')
+  
+C:\Users\kareem\source\repos\Experimental\Experimental\clsString.h(322,30): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'clsUpdateClientScreen.cpp')
+  
+C:\Users\kareem\source\repos\Experimental\Experimental\clsString.h(370,22): warning C4267: 'initializing': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'clsUpdateClientScreen.cpp')
+  
+C:\Users\kareem\source\repos\Experimental\Experimental\clsBankClient.h(28,65): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'clsUpdateClientScreen.cpp')
+  
+C:\Users\kareem\source\repos\Experimental\Experimental\clsBankClient.h(363,28): warning C4244: '+=': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'clsUpdateClientScreen.cpp')
+  
+C:\Users\kareem\source\repos\Experimental\Experimental\clsBankClient.h(376,32): warning C4244: '-=': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'clsUpdateClientScreen.cpp')
+  
+C:\Users\kareem\source\repos\Experimental\Experimental\clsInputValidate.h(115,16): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'clsUpdateClientScreen.cpp')
+  
+C:\Users\kareem\source\repos\Experimental\Experimental\clsInputValidate.h(119,26): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'clsUpdateClientScreen.cpp')
+  
+C:\Users\kareem\source\repos\Experimental\Experimental\clsUpdateClientScreen.h(47,66): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'clsUpdateClientScreen.cpp')
+  
+  clsWithdrawScreen.cpp
+C:\Users\kareem\source\repos\Experimental\Experimental\clsString.h(38,25): warning C4267: 'return': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'clsWithdrawScreen.cpp')
+  
+C:\Users\kareem\source\repos\Experimental\Experimental\clsString.h(43,29): warning C4267: 'return': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'clsWithdrawScreen.cpp')
+  
+C:\Users\kareem\source\repos\Experimental\Experimental\clsString.h(55,30): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'clsWithdrawScreen.cpp')
+  
+C:\Users\kareem\source\repos\Experimental\Experimental\clsString.h(192,29): warning C4267: 'return': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'clsWithdrawScreen.cpp')
+  
+C:\Users\kareem\source\repos\Experimental\Experimental\clsString.h(322,30): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'clsWithdrawScreen.cpp')
+  
+C:\Users\kareem\source\repos\Experimental\Experimental\clsString.h(370,22): warning C4267: 'initializing': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'clsWithdrawScreen.cpp')
+  
+C:\Users\kareem\source\repos\Experimental\Experimental\clsBankClient.h(28,65): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'clsWithdrawScreen.cpp')
+  
+C:\Users\kareem\source\repos\Experimental\Experimental\clsBankClient.h(363,28): warning C4244: '+=': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'clsWithdrawScreen.cpp')
+  
+C:\Users\kareem\source\repos\Experimental\Experimental\clsBankClient.h(376,32): warning C4244: '-=': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'clsWithdrawScreen.cpp')
+  
+C:\Users\kareem\source\repos\Experimental\Experimental\clsInputValidate.h(115,16): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'clsWithdrawScreen.cpp')
+  
+C:\Users\kareem\source\repos\Experimental\Experimental\clsInputValidate.h(119,26): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'clsWithdrawScreen.cpp')
+  
+  Experimental.cpp
+C:\Users\kareem\source\repos\Experimental\Experimental\clsString.h(38,25): warning C4267: 'return': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'Experimental.cpp')
+  
+C:\Users\kareem\source\repos\Experimental\Experimental\clsString.h(43,29): warning C4267: 'return': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'Experimental.cpp')
+  
+C:\Users\kareem\source\repos\Experimental\Experimental\clsString.h(55,30): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'Experimental.cpp')
+  
+C:\Users\kareem\source\repos\Experimental\Experimental\clsString.h(192,29): warning C4267: 'return': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'Experimental.cpp')
+  
+C:\Users\kareem\source\repos\Experimental\Experimental\clsString.h(322,30): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'Experimental.cpp')
+  
+C:\Users\kareem\source\repos\Experimental\Experimental\clsString.h(370,22): warning C4267: 'initializing': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'Experimental.cpp')
+  
+C:\Users\kareem\source\repos\Experimental\Experimental\clsInputValidate.h(115,16): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'Experimental.cpp')
+  
+C:\Users\kareem\source\repos\Experimental\Experimental\clsInputValidate.h(119,26): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'Experimental.cpp')
+  
+C:\Users\kareem\source\repos\Experimental\Experimental\clsBankClient.h(28,65): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'Experimental.cpp')
+  
+C:\Users\kareem\source\repos\Experimental\Experimental\clsBankClient.h(363,28): warning C4244: '+=': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'Experimental.cpp')
+  
+C:\Users\kareem\source\repos\Experimental\Experimental\clsBankClient.h(376,32): warning C4244: '-=': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'Experimental.cpp')
+  
+C:\Users\kareem\source\repos\Experimental\Experimental\clsAddNewClientScreen.h(30,66): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'Experimental.cpp')
+  
+C:\Users\kareem\source\repos\Experimental\Experimental\clsUpdateClientScreen.h(47,66): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'Experimental.cpp')
+  
+C:\Users\kareem\source\repos\Experimental\Experimental\clsUtil.h(64,5): warning C4102: 'defualt': unreferenced label
+  (compiling source file 'Experimental.cpp')
+  
+C:\Users\kareem\source\repos\Experimental\Experimental\clsTotalBalancesScreen.h(57,82): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+  (compiling source file 'Experimental.cpp')
+  
+C:\Users\kareem\source\repos\Experimental\Experimental\clsTransferScreen.h(36,51): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'Experimental.cpp')
+  
+C:\Users\kareem\source\repos\Experimental\Experimental\clsTransferScreen.h(40,55): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'Experimental.cpp')
+  
+C:\Users\kareem\source\repos\Experimental\Experimental\clsUpdateUserScreen.h(118,17): warning C4129: 'S': unrecognized character escape sequence
+  (compiling source file 'Experimental.cpp')
+  
+C:\Users\kareem\source\repos\Experimental\Experimental\clsLoginScreen.h(38,25): warning C4129: 'Y': unrecognized character escape sequence
+  (compiling source file 'Experimental.cpp')
+  
+  Generating Code...
+C:\Users\kareem\source\repos\Experimental\Experimental\clsLoginScreen.h(49,1): warning C4715: 'clsLoginScreen::_Login': not all control paths return a value
+C:\Users\kareem\source\repos\Experimental\Experimental\clsBankClient.h(318,1): warning C4715: 'clsBankClient::Save': not all control paths return a value
+C:\Users\kareem\source\repos\Experimental\Experimental\clsUser.h(368,1): warning C4715: 'clsUser::Save': not all control paths return a value
+  Experimental.vcxproj -> C:\Users\kareem\source\repos\Experimental\x64\Debug\Experimental.exe
